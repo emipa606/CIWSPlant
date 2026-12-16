@@ -2,9 +2,9 @@
 <Defs>
   <TerrainDef ParentName="FloorBase">
     <defName>YuanmuFloor</defName>
-    <label>原木地板</label>
+    <label>wooden floor</label>
     <renderPrecedence>250</renderPrecedence>
-    <description>原木地板，看起来比较廉价。</description>
+    <description>The wood floor looks cheap.</description>
     <texturePath>Terrain/Surfaces/WoodFloor</texturePath>
     <statBases>
       <Beauty>2</Beauty>
@@ -20,9 +20,9 @@
   </TerrainDef>
   <TerrainDef ParentName="FloorBase">
     <defName>FuheFloor</defName>
-    <label>复合地板</label>
+    <label>composite floor</label>
     <renderPrecedence>250</renderPrecedence>
-    <description>原木复合地板，漂亮但是成本高昂。</description>
+    <description>The composite floor is beautiful but expensive.</description>
     <texturePath>Terrain/Surfaces/GenericFloorTile</texturePath>
     <color>(120, 120, 120)</color>
     <!--<pathcost>-2</pathcost>-->
@@ -40,9 +40,9 @@
   </TerrainDef>
   <TerrainDef ParentName="FloorBase">
     <defName>YumiaoFloor</defName>
-    <label>育苗地</label>
+    <label>nursery land</label>
     <renderPrecedence>250</renderPrecedence>
-    <description>育苗地，施加复合肥的土地。</description>
+    <description>The land of the nursery where compound fertilizer is applied.</description>
     <texturePath>Terrain/Surfaces/SoilRich</texturePath>
     <pathCost>2</pathCost>
     <statBases>

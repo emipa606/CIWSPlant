@@ -13,4 +13,10 @@
   <YumiaoFloor.label>育苗地</YumiaoFloor.label>
   <!-- EN: 育苗地，施加复合肥的土地。 -->
   <YumiaoFloor.description>育苗地，施加复合肥的土地。</YumiaoFloor.description>
+  <!-- EN: composite floor -->
+  <!-- EN: The composite floor is beautiful but expensive. -->
+  <!-- EN: wooden floor -->
+  <!-- EN: The wood floor looks cheap. -->
+  <!-- EN: nursery land -->
+  <!-- EN: The land of the nursery where compound fertilizer is applied. -->
 </LanguageData>

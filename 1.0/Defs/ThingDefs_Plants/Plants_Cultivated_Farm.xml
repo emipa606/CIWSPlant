@@ -37,8 +37,8 @@
   </ThingDef>
   <ThingDef ParentName="PlantKaixinBase">
     <defName>PlantKaixin</defName>
-    <label>开心果树</label>
-    <description>开心果树，果实是开心果。</description>
+    <label>happy fruit tree</label>
+    <description>Happy fruit trees, fruit are happy fruit.</description>
     <statBases>
       <MaxHitPoints>85</MaxHitPoints>
       <Beauty>1</Beauty>
@@ -82,8 +82,8 @@
   </ThingDef>
   <ThingDef ParentName="PlantBase">
     <defName>PlantCIWSSanQi</defName>
-    <label>三七</label>
-    <description>五加科人参属多年生直立草本植物，对种植技能没有要求。</description>
+    <label>notoginseng</label>
+    <description>The perennial erect herbaceous plants of the genus acanthopanacis are not required for planting skills.</description>
     <statBases>
       <MaxHitPoints>85</MaxHitPoints>
       <Nutrition>0.15</Nutrition>
@@ -121,8 +121,8 @@
   </ThingDef>
   <ThingDef ParentName="PlantBase">
     <defName>PlantLongSheLan</defName>
-    <label>龙舌兰</label>
-    <description>宽大叶子的沙漠植物，花和茎可以食用。</description>
+    <label>Agave</label>
+    <description>Large leaf desert plant with flowers and stems can be eaten.</description>
     <statBases>
       <MaxHitPoints>120</MaxHitPoints>
       <Nutrition>0.2</Nutrition>
